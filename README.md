@@ -1,17 +1,3 @@
----
-title: Multimodal Document Extraction Pipeline
-emoji: 📄
-colorFrom: blue
-colorTo: blue
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: GPT-4o structured JSON extraction with validation layer
-python_version: "3.10"
----
-
 # Multimodal Document Extraction Pipeline
 
 Extracts structured JSON from document images with GPT 4o vision, validation, and human review routing.
